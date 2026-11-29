@@ -1,6 +1,4 @@
 package GameCore;
-//ID: 322374240
-//NAME: OFEK KAHARIZI
 
 import Interfaces.Collidable;
 import Interfaces.Sprite;
