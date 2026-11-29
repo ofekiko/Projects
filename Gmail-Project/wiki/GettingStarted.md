@@ -28,13 +28,20 @@ Make sure you have the following installed:
     git clone https://github.com/matanmarx24/Gmail-Project-Part-5.git
     cd Gmail-Project-Part-5
 ```
-### Step 2: Run the server
+### Step 2: Create the environment file
+Copy the example file and fill in a JWT secret:
+```bash
+cp ApiServer/.env.example ApiServer/.env
+```
+(On Windows: `copy ApiServer\.env.example ApiServer\.env`)
+
+### Step 3: Run the server
 To run the project using Docker-Compose:
 ```
 docker-compose up --build -d
 ```
 
-### Step 3: Setup the Android App
+### Step 4: Setup the Android App
 - Open Android Studio
 - Choose Open an Existing Project
 - Select the pigeonui-android directory
