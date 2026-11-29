@@ -1,5 +1,3 @@
-//ID: 322374240
-//NAME: OFEK KAHARIZI
 package GameCore;
 
 import Interfaces.HitListener;
