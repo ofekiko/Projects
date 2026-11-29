@@ -1,6 +1,3 @@
-//ID: 322374240
-//NAME: OFEK KAHARIZI
-
 import GameCore.Game;
 
 /**
