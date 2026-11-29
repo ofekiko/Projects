@@ -1,5 +1,3 @@
-//ID: 322374240
-//NAME: OFEK KAHARIZI
 package Geometry;
 
 import java.util.ArrayList;
