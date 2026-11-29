@@ -11,3 +11,4 @@ PigeonUI-Android/.idea
 PigeonUI-Android/app/build
 PigeonUI-Android/build
 *.iml
+.env
